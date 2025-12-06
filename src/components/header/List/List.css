@@ -1,0 +1,28 @@
+.products-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 20px;
+}
+.product-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  background: #fff;
+}
+.image{
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  margin-bottom: 20px;
+}
+.title {
+  font-size: 14px; 
+  bottom: 10px;
+  overflow: hidden;                 /* hide extra text */
+  text-overflow: ellipsis;   
+  /* border: 1px solid red;      */
+  cursor: pointer;
+
+}
